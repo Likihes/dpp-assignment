@@ -1,4 +1,4 @@
-# dpp-assignment
+# 3tier-Application
 Step 1: Install Prerequisites   
 Windows: Docker Desktop
 1. Download from: docker.com/products/docker-desktop
